@@ -3,9 +3,9 @@
 
 Lightweight implementation for automatic mine resets.
 
-You can get the latest build from [here](https://polymart.org/resource/mineresetlite.137) or [release](https://github.com/TeamVK/MineResetLite/releases).  The latest build includes new methods from MineResetLitePlus.
+You can get the latest build from [here](https://polymart.org/resource/mineresetlite.137) or [release](https://github.com/TeamVK/MineResetLite/releases).
 
-## Features:
+## Features
 
 - It supports the latest Minecraft version (26.x) and all previous versions.
 - It supports non-cuboid shape mines such as Polygon2D, Cylinder, Ellipsoid in addition to a traditional cuboid.  You can use WorldEdit to specify such complex shape mines.
@@ -19,6 +19,13 @@ You can get the latest build from [here](https://polymart.org/resource/minereset
   - GRANITE
   - 1:2
   - <custom_block_name_ID> (if you have custom blocks from a plugin like ItemsAdder, you can put the custom block's ID).
-- As of v3.0.0, features previously provided in MineResetLitePlus have been integrated (see "New commands & Permissions") 
-- If you want to display various placeholders in Sign/Holograms, you should. use PlaceholderAPI.  This MineResetLite comes with built-in PlaceholderAPI expansion module (no need to install separate PAPI expansion).  You can use those placeholders HolographicExtension, PAPISign (example of creating MineResetLite sign is on PAPISign's overview page) and DynamicSigns.
+- Mines can reset when a percentage of their blocks has been mined, count broken blocks, run commands for
+  lucky blocks, and give players potion effects while they are inside (see `/mrl help` for the commands).
+- To show mine information on signs or holograms, use PlaceholderAPI. MineResetLite comes with a built-in
+  PlaceholderAPI expansion (no separate expansion to install), and its placeholders work with plugins such as
+  HolographicExtension, PAPISign (its overview page has an example MineResetLite sign) and DynamicSigns.
 
+## License
+
+MineResetLite was originally written by jjkoletar, who released it under the Apache License 2.0, as stated on
+its project page (<https://dev.bukkit.org/projects/mineresetlite>). It is maintained by vk2gpz.
